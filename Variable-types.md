@@ -99,6 +99,22 @@ REPACK X TO PACKAGE
 
 If the second value is a reference to a variable (as in the third example above), the value of that variable will be overwritten and its type will be changed.
 
+## Methods
+
+### DECIMAL
+
+Return a decimal representation of the BARREL. The value returned is a PACKAGE.
+
+```
+SAIL ON WIKI
+
+REQUEST BARREL X
+
+SET X TO 1/4
+
+BROADCAST (X.DECIMAL)
+```
+
 # PACKAGE
 
 PACKAGE is text string. Its default value is `""`.
