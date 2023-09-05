@@ -1,0 +1,1 @@
+SWITCH holds a single value, either `YES` or `NO`. Its default value is `NO`.
