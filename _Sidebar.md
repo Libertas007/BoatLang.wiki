@@ -2,6 +2,7 @@
 ## Basics
 
 ### [Return value groups](https://github.com/Libertas007/BoatLang/wiki/Return-value-groups)
+### [Errors](https://github.com/Libertas007/BoatLang/wiki/Errors)
 
 ## Variable types
 
