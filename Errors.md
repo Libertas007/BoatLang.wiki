@@ -69,9 +69,17 @@ This error occurs when the syntax of the program is invalid. Always refer to the
 
 Check if the program syntax is valid.
 
+## `MethodNotImplemented`
+
+This error occurs when a built-in method (such as `ADD` and `REPACK`) are being called on a variable type that doesn't implement this method.
+
+### How to fix?
+
+Check the type documentation for the *Implementations* header to see what methods does the type implement. 
+
 ## `MismatchedTypes`
 
-The error occurs when a function is being called but an argument has a type different to the type requested.
+This error occurs when a function is being called but an argument has a type different to the type requested.
 
 ### How to fix?
 
@@ -132,6 +140,14 @@ This error occurs when the identifier that is being exported cannot be found.
 ### How to fix?
 
 Check if the identifier has been defined or whether there isn't a typo in the identifier name.
+
+## `UnknownMethod`
+
+This error occurs when the method called on a variable has not been defined.
+
+### How to fix?
+
+Check if the method exists or if there isn't any typo in the method name.
 
 ## `UnknownType`
 
